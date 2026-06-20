@@ -1,11 +1,11 @@
 # # ============================================================
 # Project: AI Workforce Transformation Capstone
-# Script: 05_eda_adoption.py
-# Author: Jeet Kar
-# Purpose:
-#   - Analyze AI adoption by industry
-#   - Generate bar chart visualization
-# ============================================================
+"""
+Script: 05_eda_adoption.py
+Purpose: Analyze AI adoption across industries
+Author: Jeet Kar
+Project: AI Workforce Capstone
+"""
 
 
 import pandas as pd
