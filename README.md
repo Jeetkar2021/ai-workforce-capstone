@@ -40,6 +40,14 @@ Power BI
 MAE: 2.93
 R²: 0.578
 
+## Key Results
+- Total Companies Analyzed: 150,000
+- Average AI Adoption Rate: 36.41%
+- Average Productivity Gain: 9.27%
+- Average Net Job Impact: 6.51
+- Top Industry: Technology
+- ML Model R² Score: 0.578
+
 ## Visuals
 (embed chart images)
 
